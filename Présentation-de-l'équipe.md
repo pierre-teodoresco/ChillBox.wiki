@@ -1,4 +1,20 @@
 ### Alan Fresco
+- **Compétences techniques** :
+Technologies :
+> - Web : Javascript, HTML, CSS, Java
+> - Système : C, Bash, PowerShell, Ada, Docker
+> - Mobile : Android
+> - Modélisation : Matlab
+Outils de développement :
+> - Visual Studio
+> - Visual Studio Code
+> - Matlab
+> - CoqIDE
+> - Eclipse
+- **Expérience** : J'ai déjà utilisé AndroidStudio l'année dernière dans le cadre de mes études pour réaliser une application de podomètrie et une application de domotique fictive pour mieux appréhender les différents aspects du logiciel.
+- **Objectifs personnels** : J'aimerais affiner mes compétences en programmation mobile afin de potentiellement pouvoir créer des jeux multi-plateformes sur appareils portables.
+- **Moyens de communication privilégiés** : Discord, Courriel, divers applications de messagerie électronique comme Messenger ou WhatsApp, et la réunion en présence est aussi très envisageable.
+- **Caractéristique ou spécialité pour le travail en équipe** : Je suis à l'écoute de toutes idées et propositions, je m'adapte généralement assez bien et j'essaie toujours d'apporter des idées nouvelles à l'équipe.
 
 ### Pierre Teodoresco
 - **Compétences techniques** : J'ai eu l'occasion d'utiliser de nombreuses technologies différentes en matière de programmation.
