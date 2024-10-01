@@ -1,4 +1,4 @@
-# CHILLBOX
+# ChillBox
 
 ### Concept général
 - Il s’agit d’une application mobile de relaxation, de méditation et de concentration
