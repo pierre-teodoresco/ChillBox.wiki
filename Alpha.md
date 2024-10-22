@@ -27,7 +27,7 @@
 * Forum
 * Ambiance naturelle pour la relaxation
 * Vidéos d'animaux mignons
-* Changer l'icon de l'application par le logo de Chillbox
+* Changer l'icône de l'application par le logo de Chillbox
 
 ## Modifications
 
