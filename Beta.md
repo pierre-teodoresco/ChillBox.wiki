@@ -1,0 +1,38 @@
+## Environnement de test
+
+#### Physique
+* Lenovo Tab P11 (2nd Gen)
+* Android 13
+* 11.5"
+
+#### Émulateur
+* Google Pixel 8
+* Android 15
+* 6.2"
+
+## Rapport d'avancement
+
+#### Ce qui a été fait
+* Mise à jour du Home Screen avec l'intégration d'un carousel pour choisir un widget.
+* Refactoring de la code base pour utiliser l'architecture ViewModel.
+* Passage d'une application à plusieurs activity à une seule activity avec un changement de screen.
+* Custom Slider pour remplacer les sliders par défaut de Compose.
+* Minuteur pomodoro avec timer personnalisable.
+* Jeu de color picker.
+* Son d'ambiance.
+* Bug fix du back button qui faisait crasher l'application si l'utilisateur appuyait plusieurs fois rapidement dessus.
+
+#### Ce qu'il reste à faire
+* Infinite scroller de video d'animaux mignons.
+* Moderniser le Home Screen.
+* Changer la police
+* Changer les couleurs
+* Dark theme
+* Splash screen au démarrage.
+* Changer l'icône de l'application par le logo de Chillbox.
+
+## Modifications
+
+Concernant les fonctionnalités, nous avons choisi de ne pas poursuivre le développement d'un forum.
+
+Le reste des modifications concernent la code base avec un refactoring conséquent pour permettre de scale plus facilement l'application et garder une architecture cohérente.
