@@ -30,6 +30,8 @@
 * Dark theme
 * Splash screen au démarrage.
 * Changer l'icône de l'application par le logo de Chillbox.
+* Retour haptique sur les boutons.
+* Dans la Lofi Radio faire en sorte que la musique reprenne là où elle s'est arrêté quand l'utilisateur quitte l'écran.
 
 ## Modifications
 Concernant les fonctionnalités, nous avons choisi de ne pas poursuivre le développement d'un forum. Nous avons aussi modifié le Home Screen pour le rendre plus moderne.
