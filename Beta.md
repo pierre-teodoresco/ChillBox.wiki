@@ -33,6 +33,6 @@
 
 ## Modifications
 
-Concernant les fonctionnalités, nous avons choisi de ne pas poursuivre le développement d'un forum.
+Concernant les fonctionnalités, nous avons choisi de ne pas poursuivre le développement d'un forum. Nous avons aussi modifié le Home Screen pour le rendre plus moderne.
 
 Le reste des modifications concernent la code base avec un refactoring conséquent pour permettre de scale plus facilement l'application et garder une architecture cohérente.
