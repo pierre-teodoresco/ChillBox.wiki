@@ -46,6 +46,6 @@ Nous aimerions que l'utilisateur commence par explorer le menu principal. Ensuit
 ### Questions
 * Est-ce que tu t'es senti perdu en parcourant l'application ?
 * Si tu pouvais rajouter un widget, lequel ?
-* Lequel des widgets actuels as-tu préféré utiliser?
+* Lequel des widgets actuels as-tu préféré utiliser ?
 * Quelle fonctionnalité ou widget as-tu trouvé le plus difficile à comprendre ou à utiliser ? Pourquoi ?
 * As-tu rencontré des bugs ou des problèmes techniques en utilisant l'application ? Si oui, lesquels ?
