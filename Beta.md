@@ -44,8 +44,8 @@ Le reste des modifications concernent la code base avec un refactoring conséque
 Nous aimerions que l'utilisateur commence par explorer le menu principal. Ensuite, il pourrait essayer les différents widgets. Il est important qu'on laisse une totale liberté à l'utilisateur pour vérifier si notre design est intuitif. Si un utilisateur reste trop longtemps sur un widget, il faut que nous l'orientons vers un autre widget pour lui faire explorer tous les widgets.
 
 ### Questions
-Est-ce que tu t'es senti perdu en parcourant l'application ?
-Si tu pouvais rajouter un widget, lequel ?
-Lequel des widgets actuels as-tu préféré utiliser?
-Quelle fonctionnalité ou widget as-tu trouvé le plus difficile à comprendre ou à utiliser ? Pourquoi ?
-As-tu rencontré des bugs ou des problèmes techniques en utilisant l'application ? Si oui, lesquels ?
+* Est-ce que tu t'es senti perdu en parcourant l'application ?
+* Si tu pouvais rajouter un widget, lequel ?
+* Lequel des widgets actuels as-tu préféré utiliser?
+* Quelle fonctionnalité ou widget as-tu trouvé le plus difficile à comprendre ou à utiliser ? Pourquoi ?
+* As-tu rencontré des bugs ou des problèmes techniques en utilisant l'application ? Si oui, lesquels ?
