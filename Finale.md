@@ -54,4 +54,4 @@ Voici un lien pour accéder en détails aux résultats : [https://docs.google.co
 Nous avons aussi posé des questions plus ouvertes aux testeurs comme leur fonctionnalité préférée dans l'application, ou bien une fonctionnalité qui n'est pas présente dans l'application mais qu'ils aimeraient voir apparaître.
 
 Pour la fonctionnalité préférée, les réponses les plus plébiscitées sont la station radio et les sons d'ambiance.
-En ce qui concerne les nouvelles fonctionnalités, nous avons eu des recommandations pour des jeux, une traduction française de l'application ou bien encore un système de lecture de la radio lofi en arrière plan. 
+En ce qui concerne les nouvelles fonctionnalités, nous avons eu des recommandations pour des jeux, une traduction française de l'application ou bien encore un système de lecture de la radio lofi en arrière-plan. 
