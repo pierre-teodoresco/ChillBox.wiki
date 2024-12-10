@@ -19,6 +19,7 @@ Le projet ne requiert aucun pré requis. Il suffit de l'ouvrir avec Android Stud
 * La fonctionnalité permettant de regarder des videos de chats mignons.
 * Changement de la font
 * 2 nouvelles palettes de couleurs viennent remplacer l'ancienne palette.
+* Du polish
 
 #### Ce qu'il reste à faire
 * Héberger davantage de musique pour la station de radio sur un serveur OU effectuer des requêtes via une API vers un serveur qui en héberge déjà.
