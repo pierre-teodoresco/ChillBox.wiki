@@ -30,16 +30,19 @@ Pour nos tests d'utilisabilité nous avons utilisé l'approche System Usability 
 #### Scores SUS moyen
 Sur 6 tests remplies par des utilisateurs à la suite d'un test, voici le résultat moyen par question, ainsi que le score final moyen.
 1/5 étant "Pas du tout d'accord" et 5/5 "Tout à fait d'accord".
-* 1 - Je voudrais utiliser ce système fréquemment : 4/5
-* 2 - Ce système est inutilement complexe : 1/5
-* 3 - Ce système est facile à utiliser : 4/5
-* 4 - J’aurais besoin du soutien d’une personne technicienne pour être capable d’utiliser ce système : 1/5
-* 5 - Les différentes fonctionnalités de ce système sont bien intégrées : 5/5
-* 6 - Il y a trop d’incohérences dans ce système : 1/5
-* 7 - La plupart des gens apprendront à utiliser ce système très rapidement : 5/5
-* 8 - Ce système est très lourd à utiliser : 1/5
-* 9 - Je me suis senti très en confiance en utilisant ce système : 5/5
-* 10 - J’ai eu besoin d’apprendre beaucoup de choses avant de pouvoir utiliser ce système : 1/5
+| **Question**                                                                 | **Évaluation** |
+|------------------------------------------------------------------------------|----------------|
+| Je voudrais utiliser ce système fréquemment                                  | 4/5            |
+| Ce système est inutilement complexe                                          | 1/5            |
+| Ce système est facile à utiliser                                             | 4/5            |
+| J’aurais besoin du soutien d’une personne technicienne pour être capable d’utiliser ce système | 1/5 |
+| Les différentes fonctionnalités de ce système sont bien intégrées            | 5/5            |
+| Il y a trop d’incohérences dans ce système                                   | 1/5            |
+| La plupart des gens apprendront à utiliser ce système très rapidement        | 5/5            |
+| Ce système est très lourd à utiliser                                         | 1/5            |
+| Je me suis senti très en confiance en utilisant ce système                   | 5/5            |
+| J’ai eu besoin d’apprendre beaucoup de choses avant de pouvoir utiliser ce système | 1/5 |
+
 
 Le score final moyen est de 95/100.
 
