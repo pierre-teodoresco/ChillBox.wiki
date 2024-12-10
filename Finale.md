@@ -1,6 +1,6 @@
 ## Environnement de test
 
-#### Pré requis
+#### Pré requis
 Le projet ne requiert aucun pré requis. Il suffit de l'ouvrir avec Android Studio et laisser Graddle récupérer les dépendances nécessaires.
 
 #### Physique
