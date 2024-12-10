@@ -23,7 +23,8 @@ Le projet ne requiert aucun pré requis. Il suffit de l'ouvrir avec Android Stud
 
 #### Ce qu'il reste à faire
 * Héberger davantage de musique pour la station de radio sur un serveur OU effectuer des requêtes via une API vers un serveur qui en héberge déjà.
-* De la même manière (via hébergement ou requêtes), faire en sorte d'augmenter la base de vidéos d'animaux mignons en proposant une expérience proche d'un infinite scroller comme on pourrait retrouver sur Tik Tok (mais toujours orienté vers les vidéos d'animaux). 
+* De la même manière (via hébergement ou requêtes), faire en sorte d'augmenter la base de vidéos d'animaux mignons en proposant une expérience proche d'un infinite scroller comme on pourrait retrouver sur Tik Tok (mais toujours orienté vers les vidéos d'animaux).
+* Ajout d'un jeu adapté pour les personnes sujettes au daltonisme.
 
 ## Tests d'utilisabilité
 Pour nos tests d'utilisabilité nous avons utilisé l'approche System Usability Scale (SUS).
