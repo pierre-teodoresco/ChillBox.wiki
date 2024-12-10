@@ -45,7 +45,7 @@ Le score final moyen est de 95/100.
 
 Voici un lien pour accéder en détails aux résultats : [https://docs.google.com/spreadsheets/d/125LCGnNE5_ed_bHzjG1_D3h-G62wPRP1Vni_XdNtdew/edit?usp=sharing](https://docs.google.com/spreadsheets/d/125LCGnNE5_ed_bHzjG1_D3h-G62wPRP1Vni_XdNtdew/edit?usp=sharing).
 
-#### Questions ouvertes
+#### Questions ouvertes
 Nous avons aussi posé des questions plus ouvertes aux testeurs comme leur fonctionnalité préférée dans l'application, ou bien une fonctionnalité qui n'est pas présente dans l'application mais qu'ils aimeraient voir apparaître.
 
 Pour la fonctionnalité préférée, les réponses les plus plébiscitées sont la station radio et les sons d'ambiance.
