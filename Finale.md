@@ -29,7 +29,7 @@ Le projet ne requiert aucun pré requis. Il suffit de l'ouvrir avec Android Stud
 ## Tests d'utilisabilité
 Pour nos tests d'utilisabilité nous avons utilisé l'approche System Usability Scale (SUS).
 
-#### Scores SUS moyen
+#### Scores SUS moyens
 Sur 6 tests remplies par des utilisateurs à la suite d'un test, voici le résultat moyen par question, ainsi que le score final moyen.
 1/5 étant "Pas du tout d'accord" et 5/5 "Tout à fait d'accord".
 | **Question**                                                                 | **Évaluation** |
